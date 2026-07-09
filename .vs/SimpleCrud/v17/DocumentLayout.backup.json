@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\serviceimpls\\userserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\serviceimpls\\userserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\repositories\\userrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\repositories\\userrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\mappers\\postobjectmappers\\users\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\mappers\\postobjectmappers\\users\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\simplecrud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\simplecrud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\validations\\useraddrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\validations\\useraddrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\validations\\userupdaterequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\validations\\userupdaterequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\responses\\users\\useraddresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\responses\\users\\useraddresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\responses\\users\\userreadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\responses\\users\\userreadresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\requests\\users\\useraddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\requests\\users\\useraddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\requests\\users\\userupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\requests\\users\\userupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\responses\\users\\userdeleteresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\responses\\users\\userdeleteresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\responses\\users\\userupdateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\responses\\users\\userupdateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\migrations\\20250715185451_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\migrations\\20250715185451_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|c:\\users\\eduar\\documents\\curso c# - backend  - hector de leon\\simplecrud\\simplecrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43A36E49-B5C9-419A-899B-6043FDF6F685}|SimpleCrud\\SimpleCrud.csproj|solutionrelative:simplecrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepositoryImpl.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Repositories\\UserRepositoryImpl.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Repositories\\UserRepositoryImpl.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Repositories\\UserRepositoryImpl.cs",
+              "RelativeToolTip": "SimpleCrud\\Repositories\\UserRepositoryImpl.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T23:25:37.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "SimpleCrud\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T23:20:46.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SimpleCrud",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\SimpleCrud.csproj",
+              "RelativeDocumentMoniker": "SimpleCrud\\SimpleCrud.csproj",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\SimpleCrud.csproj",
+              "RelativeToolTip": "SimpleCrud\\SimpleCrud.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-18T23:18:14.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\ServiceImpls\\UserServiceImpl.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\ServiceImpls\\UserServiceImpl.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\ServiceImpls\\UserServiceImpl.cs",
+              "RelativeToolTip": "SimpleCrud\\ServiceImpls\\UserServiceImpl.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T17:59:01.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SimpleCrud\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T03:21:57.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Program.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Program.cs",
+              "RelativeToolTip": "SimpleCrud\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:06:12.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserMapper.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Mappers\\PostObjectMappers\\Users\\UserMapper.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Mappers\\PostObjectMappers\\Users\\UserMapper.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Mappers\\PostObjectMappers\\Users\\UserMapper.cs",
+              "RelativeToolTip": "SimpleCrud\\Mappers\\PostObjectMappers\\Users\\UserMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T03:28:39.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Services\\IUserService.cs",
+              "RelativeToolTip": "SimpleCrud\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T16:43:49.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserUpdateRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Validations\\UserUpdateRequestValidator.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Validations\\UserUpdateRequestValidator.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Validations\\UserUpdateRequestValidator.cs",
+              "RelativeToolTip": "SimpleCrud\\Validations\\UserUpdateRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T16:21:32.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserAddRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Validations\\UserAddRequestValidator.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Validations\\UserAddRequestValidator.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Validations\\UserAddRequestValidator.cs",
+              "RelativeToolTip": "SimpleCrud\\Validations\\UserAddRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T15:43:54.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserAddResponse.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserAddResponse.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Responses\\Users\\UserAddResponse.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserAddResponse.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Responses\\Users\\UserAddResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T03:27:50.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserReadResponse.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserReadResponse.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Responses\\Users\\UserReadResponse.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserReadResponse.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Responses\\Users\\UserReadResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T03:36:01.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserAddRequest.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Requests\\Users\\UserAddRequest.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Requests\\Users\\UserAddRequest.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Requests\\Users\\UserAddRequest.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Requests\\Users\\UserAddRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T03:26:13.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Requests\\Users\\UserUpdateRequest.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Requests\\Users\\UserUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Requests\\Users\\UserUpdateRequest.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Requests\\Users\\UserUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T14:04:39.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDeleteResponse.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserDeleteResponse.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Responses\\Users\\UserDeleteResponse.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserDeleteResponse.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Responses\\Users\\UserDeleteResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T17:48:34.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserUpdateResponse.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserUpdateResponse.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Responses\\Users\\UserUpdateResponse.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Responses\\Users\\UserUpdateResponse.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Responses\\Users\\UserUpdateResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T14:04:08.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T19:45:52.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Models\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Models\\Entities\\Product.cs",
+              "RelativeToolTip": "SimpleCrud\\Models\\Entities\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T19:45:14.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250715185451_InitDB.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Migrations\\20250715185451_InitDB.cs",
+              "RelativeDocumentMoniker": "SimpleCrud\\Migrations\\20250715185451_InitDB.cs",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\Migrations\\20250715185451_InitDB.cs",
+              "RelativeToolTip": "SimpleCrud\\Migrations\\20250715185451_InitDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:54:52.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\appsettings.json",
+              "RelativeDocumentMoniker": "SimpleCrud\\appsettings.json",
+              "ToolTip": "C:\\Users\\eduar\\Documents\\CURSO C# - BACKEND  - HECTOR DE LEON\\SimpleCrud\\SimpleCrud\\appsettings.json",
+              "RelativeToolTip": "SimpleCrud\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-15T17:55:09.818Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
